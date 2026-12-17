@@ -739,8 +739,7 @@ do
   local servers = {
     -- clangd = {},
     -- gopls = {},
-    pyright = {},
-    jedi_language_server = {},
+    -- pyright = {},
     ts_ls = {},
     -- tsc = {},
     --
